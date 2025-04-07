@@ -1,5 +1,10 @@
 <details>
 <summary>API fetching</summary>
+
+Ik heb een workshopje gevolgd van Cyd over het aansluiten van API & data filteren. Tijdens de workshop dat ik API gebruikt van pokemon api, maar voor mijn project ga ik petfinder API gebruiken. De API maakt alleen gebruik van Oauth2, een token met secret api, api-key & base_url. Ik heb aan chat gevraagd of die een stukje code kon toevoegen om ervoor te zorgen dat die authenticator werkt!
+
+<img width="803" alt="Scherm­afbeelding 2025-04-07 om 13 19 50" src="https://github.com/user-attachments/assets/f5592c12-6e80-4aeb-bf22-e2b7fe611edf" />
+
 </details>
 
 ***
