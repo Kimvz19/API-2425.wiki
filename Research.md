@@ -5,10 +5,14 @@ Ik heb een workshopje gevolgd van Cyd over het aansluiten van API & data filtere
 
 <img width="803" alt="Scherm­afbeelding 2025-04-07 om 13 19 50" src="https://github.com/user-attachments/assets/f5592c12-6e80-4aeb-bf22-e2b7fe611edf" />
 
+bron api : https://www.petfinder.com/user/developer-settings/
+
 </details>
 
 <details>
 <summary> API workshop with Pokemon </summary>
+Bron api : https://pokeapi.co/
+</details>
 
 ## Basic research
 
