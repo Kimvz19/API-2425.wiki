@@ -7,6 +7,9 @@ Ik heb een workshopje gevolgd van Cyd over het aansluiten van API & data filtere
 
 </details>
 
+<details>
+<summary> API workshop with Pokemon </summary>
+
 ## Basic research
 
 <details>
