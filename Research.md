@@ -18,4 +18,7 @@ Bron api : https://pokeapi.co/
 
 <details>
 <summary>Mapjes, juiste nesting</summary>
+<img width="730" alt="Scherm­afbeelding 2025-04-07 om 13 45 00" src="https://github.com/user-attachments/assets/0ab6c5ae-ac0a-4d99-a0b9-406dee08f594" />
+
+
 </details>
