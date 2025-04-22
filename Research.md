@@ -11,7 +11,8 @@ bron api : https://www.petfinder.com/user/developer-settings/
 
 <details>
 <summary> API workshop with Pokemon </summary>
-Bron api : https://pokeapi.co/
+Bron api : https://pokeapi.co
+<br>
 Als eerst heb ik geoefend met het ophalen van data met de api van Pokemon. Dit was workshopje van Cyd.
 </details>
 
