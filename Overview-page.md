@@ -4,7 +4,6 @@ Img > uitwerking
 ***
 
 <details>
-<summary>UX, UI Design</summary>
 </details>
 
 <details>
