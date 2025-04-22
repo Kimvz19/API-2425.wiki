@@ -2,18 +2,18 @@ Img > uitwerking
 
 
 ***
-
+### UX, UI Design
 <details>
 </details>
 
+### Web api & content api
 <details>
-<summary>Web api & content api</summary>
 </details>
 
+### Functionaliteiten
 <details>
-<summary>Functionaliteiten</summary>
 </details>
 
+### Bronnen
 <details>
-<summary>Bronnen</summary>
 </details>
