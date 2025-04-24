@@ -51,6 +51,7 @@ Main functionaliteit : Node local storage, GePoste dieren weergeven met de boole
 
 <details>
 <summary>Bronnen</summary>
+<br>
 * https://www.npmjs.com/package/body-parser
 * https://www.npmjs.com/package/node-localstorage
 * https://chatgpt.com/share/e/6809ddd8-f758-8004-b239-d514f4d2be7c
