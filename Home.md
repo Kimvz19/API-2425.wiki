@@ -1,6 +1,11 @@
 Welcome to my project API! 
 Voor mijn project heb ik in 4 weken gewerkt aan een website, die gebruik maakt van een Petfinder APi. Deze API bevat data uit Amerika met alle asieldieren. Op mijn website geef ik deze dieren een eigen plekje zodat gebruikers de dieren te zien krijgen. Ieder dier heeft zijn eigen detail pagina, de gebruiker kan dieren opslaan op zijn eigen favorieten pagina en kan de dieren hun locatie bekijken!
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 ## Content API
 #### Petfinder API
 Deze API wordt gebruikt om informatie op te halen over dieren die beschikbaar zijn voor adoptie. De Petfinder API levert gegevens zoals naam, ras, leeftijd, geslacht, locatie en afbeeldingen van de dieren. Hierdoor kunnen gebruikers eenvoudig geschikte huisdieren vinden op basis van hun voorkeuren en woonplaats. De API biedt uitgebreide zoekmogelijkheden en ondersteunt filtering op diverse criteria, wat zorgt voor een persoonlijke gebruikerservaring.
