@@ -3,6 +3,8 @@ Voor mijn project heb ik in 4 weken gewerkt aan een website, die gebruik maakt v
 <br>
 <br>
 <br>
+
+<img width="1377" alt="Scherm­afbeelding 2025-04-24 om 09 07 45" src="https://github.com/user-attachments/assets/2095eda9-0577-4cdc-a33e-5da70120c7d4" />
 <br>
 <br>
 <br>
@@ -22,9 +24,6 @@ Deze API wordt gebruikt om gegevens lokaal op te slaan binnen de Node.js-omgevin
 #### View Transitions API
 De View Transitions API maakt het mogelijk om vloeiende overgangen te creëren tussen verschillende weergaven of pagina's op de site. Hiermee wordt het wisselen van schermen minder abrupt en visueel aantrekkelijker. Dit draagt bij aan een naadloze navigatie-ervaring, vooral bij interacties zoals het bekijken van dierprofielen of het wisselen tussen lijsten en detailpagina’s.
 
-
-
-<img width="1377" alt="Scherm­afbeelding 2025-04-24 om 09 07 45" src="https://github.com/user-attachments/assets/2095eda9-0577-4cdc-a33e-5da70120c7d4" />
 
 <img width="1375" alt="Scherm­afbeelding 2025-04-24 om 09 08 49" src="https://github.com/user-attachments/assets/c644a2ec-ddd4-4884-9e86-43f2ae9a4e62" />
 
