@@ -16,6 +16,15 @@ Mijn idee voor de UX, UI was dat het makkelijk werd voor de gebruiker om te zien
 1) De detail pagina te bekijken van het dier
 <br>
 2) Het dier verwijderen uit de favorieten
+
+De overview page heeft van styling wel wat overeenkomsten met de overview, ook met een reden, zodat de gebruiker weet hoe alles werkt en wat ze kunnen verwachten. 
+
+Ik heb een blank state toegevoegd, als de gebruiker nog geen dier heeft toegevoegd aan hij/zij favorieten!
+<img width="500" alt="Scherm­afbeelding 2025-04-24 om 08 29 56" src="https://github.com/user-attachments/assets/14a4b9c8-4b4d-48aa-ae57-d055a1500f33" />
+
+Bij de delete button is express een hartje neergezet omdat dit weer de gebruiker feedback geeft over de handeling die zij net hebben uitgevoerd op de home / overview page. 
+<img width="285" alt="Scherm­afbeelding 2025-04-24 om 08 31 12" src="https://github.com/user-attachments/assets/efc65425-754c-4546-b4ed-eb227439a0f7" />
+
 </details>
 
 <details>
