@@ -6,7 +6,9 @@ Alle illustraties: Denk aan logo, achtergrond afbeelding, favicon enzv heb ik ze
 <br> 
 <br>
 De favicon & logo : 
+<br> 
 ![favicon](https://github.com/user-attachments/assets/fa4fab95-9174-4895-896a-629fa9d6ce28)
+<br>
 ![main-logo](https://github.com/user-attachments/assets/2b2e775b-5c2a-475e-b647-ebb244678227)
 <br> 
 <br>
