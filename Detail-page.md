@@ -1,7 +1,8 @@
-Img > uitwerking 
 
 
 ***
+
+## Het proces 
 
 <details>
 <summary>UX, UI Design</summary>
