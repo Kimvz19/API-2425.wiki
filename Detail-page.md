@@ -23,7 +23,13 @@
 
 ## UX, UI Design
 <details>
+Voor de UX, UI zat ik lang vast. Ik wilde het diertje op een leuke manier weergeven. Ik had een design gemaakt op Figma met de look and feel, maar door tijdsnood is de view transition niet helemaal gelukt, maar ik ben wel trots op het eindresultaat!
 </details>
+
+Dit was mijn Figma Wireframe voor de detail page!
+<br>
+<img width="659" alt="Scherm­afbeelding 2025-04-24 om 09 21 36" src="https://github.com/user-attachments/assets/1b5183d3-d18c-429f-8ae3-762adc0241f0" />
+
 
 ## Web api & content api
 <details>
