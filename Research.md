@@ -20,6 +20,7 @@ Als eerst heb ik geoefend met het ophalen van data met de api van Pokemon. Dit w
 </details>
 
 ## Basic research
+<img width="1373" alt="Scherm­afbeelding 2025-04-24 om 09 04 45" src="https://github.com/user-attachments/assets/147309ae-5b3e-46cf-b9d3-136587b8201f" />
 
 <details>
 <summary>Mapjes, juiste nesting</summary>
