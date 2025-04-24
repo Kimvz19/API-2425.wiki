@@ -4,9 +4,9 @@
 ***
 
 ## Het proces
-<img width="1556" alt="Scherm­afbeelding 2025-04-24 om 08 27 53" src="https://github.com/user-attachments/assets/7c1fee36-b0ca-4b18-99ca-82d82734b3e0" />
+<img width="400" alt="Scherm­afbeelding 2025-04-24 om 08 27 53" src="https://github.com/user-attachments/assets/7c1fee36-b0ca-4b18-99ca-82d82734b3e0" />
 
-<img width="1379" alt="Scherm­afbeelding 2025-04-14 om 11 37 11" src="https://github.com/user-attachments/assets/8c18b8e1-59c7-4cdf-ba32-f1000167e515" />
+<img width="400" alt="Scherm­afbeelding 2025-04-14 om 11 37 11" src="https://github.com/user-attachments/assets/8c18b8e1-59c7-4cdf-ba32-f1000167e515" />
 
 
 <details>
