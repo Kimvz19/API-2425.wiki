@@ -1,5 +1,8 @@
 Welcome to my project API! 
 Voor mijn project heb ik in 4 weken gewerkt aan een website, die gebruik maakt van een Petfinder APi. Deze API bevat data uit Amerika met alle asieldieren. Op mijn website geef ik deze dieren een eigen plekje zodat gebruikers de dieren te zien krijgen. Ieder dier heeft zijn eigen detail pagina, de gebruiker kan dieren opslaan op zijn eigen favorieten pagina en kan de dieren hun locatie bekijken!
+
+Op de detail pagina laad ik vooral informatieve data in over het dier die de gebruiker zou willen weten. Voor dit onderdeel heb ook onderzoek naar andere asiel websites en het hier op afgesteld. 
+
 <br>
 <br>
 <br>
