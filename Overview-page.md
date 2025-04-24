@@ -54,8 +54,7 @@ Voor deze pagina gebruik ik voor data:
 
 ### Functionaliteiten
 <details>
+De functionaliteiten op mijn overview page zijn het toevoegen van de favorieten & de details pagina's bekijken van de dieren & de link naar de  favorieten overview page!
 </details>
 
-### Bronnen
-<details>
-</details>
+
