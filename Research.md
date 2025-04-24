@@ -29,4 +29,8 @@ Als eerst heb ik geoefend met het ophalen van data met de api van Pokemon. Dit w
 
 <details>
 <summary>Web- & content api's</summary>
+- de content api : Petfinder & GeoAPI
+- WebAPI : Fetchen, Node Local Storage & view transitions
+
+Is view transitions niet helemaal gelukt, maar ik heb er wel mee geëxperimenteerd en geprobeerd uit te vogelen waarom het niet werkte!
 </details>
