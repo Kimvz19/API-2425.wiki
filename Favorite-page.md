@@ -6,6 +6,7 @@
 <details>
 <summary>UX, UI Design</summary>
 Mijn idee voor de UX, UI was dat het makkelijk werd voor de gebruiker om te zien welke dieren ze hadden geliked. In dit geval waren het meerdere dieren, dus is het het handigst om de dieren naast elkaar weer te geven. Bij elk dier krijgt de gebruiker de 2 opties:
+<br>
 1) De detail pagina te bekijken van het dier
 2) Het dier verwijderen uit de favorieten
 </details>
