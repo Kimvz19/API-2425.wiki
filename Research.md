@@ -6,6 +6,8 @@ Ik heb een workshopje gevolgd van Cyd over het aansluiten van API & data filtere
 <img width="803" alt="Scherm­afbeelding 2025-04-07 om 13 19 50" src="https://github.com/user-attachments/assets/f5592c12-6e80-4aeb-bf22-e2b7fe611edf" />
 
 bron api : https://www.petfinder.com/user/developer-settings/
+<img width="1273" alt="Scherm­afbeelding 2025-04-24 om 09 29 31" src="https://github.com/user-attachments/assets/e5c5a1ca-0f90-4073-b491-1f793a48537e" />
+
 
 </details>
 
@@ -29,7 +31,9 @@ Als eerst heb ik geoefend met het ophalen van data met de api van Pokemon. Dit w
 
 <details>
 <summary>Web- & content api's</summary>
+<br>
 - de content api : Petfinder & GeoAPI
+<br>
 - WebAPI : Fetchen, Node Local Storage & view transitions
 
 Is view transitions niet helemaal gelukt, maar ik heb er wel mee geëxperimenteerd en geprobeerd uit te vogelen waarom het niet werkte!
