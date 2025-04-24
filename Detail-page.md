@@ -3,8 +3,12 @@
 
 <img width="599" alt="Scherm­afbeelding 2025-04-24 om 08 59 16" src="https://github.com/user-attachments/assets/21189e31-6d26-4f3f-9aaa-1fc203d91770" />
 
+<img width="500" alt="Scherm­afbeelding 2025-04-24 om 09 12 15" src="https://github.com/user-attachments/assets/59e3575e-195d-407d-a8e8-f3580a868a87" />
+
+
 
 ***
+
 
 ## Het proces 
 <img width="400" alt="Scherm­afbeelding 2025-04-21 om 15 55 23" src="https://github.com/user-attachments/assets/2302f8c1-22e1-4fd7-a1d6-1639c39447dc" />
