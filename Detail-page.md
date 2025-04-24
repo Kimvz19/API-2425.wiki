@@ -7,6 +7,13 @@
 ***
 
 ## Het proces 
+<img width="400" alt="Scherm­afbeelding 2025-04-21 om 15 55 23" src="https://github.com/user-attachments/assets/2302f8c1-22e1-4fd7-a1d6-1639c39447dc" />
+
+<img width="400" alt="Scherm­afbeelding 2025-04-21 om 16 16 42" src="https://github.com/user-attachments/assets/1b514828-7c30-4dfe-9099-52ea16aea3c1" />
+
+<img width="400" alt="Scherm­afbeelding 2025-04-24 om 09 02 49" src="https://github.com/user-attachments/assets/042a2e27-399a-4fe7-8f90-ee98fbea601d" />
+
+<img width="400" alt="Scherm­afbeelding 2025-04-24 om 09 03 07" src="https://github.com/user-attachments/assets/4fda7789-5fe7-4446-a26c-e6d8d7d18e0b" />
 
 ## UX, UI Design
 <details>
