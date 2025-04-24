@@ -13,6 +13,8 @@
 ## Het proces 
 <img width="400" alt="Scherm­afbeelding 2025-04-21 om 15 55 23" src="https://github.com/user-attachments/assets/2302f8c1-22e1-4fd7-a1d6-1639c39447dc" />
 
+<img width="400" alt="Scherm­afbeelding 2025-04-07 om 14 57 38" src="https://github.com/user-attachments/assets/0c3e6e42-9bf9-44ed-a329-9a2333e6828b" />
+
 <img width="400" alt="Scherm­afbeelding 2025-04-21 om 16 16 42" src="https://github.com/user-attachments/assets/1b514828-7c30-4dfe-9099-52ea16aea3c1" />
 
 <img width="400" alt="Scherm­afbeelding 2025-04-24 om 09 02 49" src="https://github.com/user-attachments/assets/042a2e27-399a-4fe7-8f90-ee98fbea601d" />
@@ -35,8 +37,14 @@ Voor deze pagina gebruik ik voor data:
 
 ## Functionaliteiten
 <details>
+Op deze pagina is het mogelijk om meer over het diertje te leren. Ze hebben allemaal een description, link naar de echte page van Petfinder voor meer informatie. De dieren hebben ook een locatie met een mapje die interactief is. Je kunt op de main image klikken en vergroter, er is een extra gallery van foto's te zien als er meerdere foto's beschikbaar zijn! En elk dier heeft zijn eigen kenmerken: hierin wordt beschreven of het een mannetje/ vrouwtje, hoe oud enzv. Meer gericht op de basic informatie die een gebruiker wil lezen.
 </details>
 
 ## Bronnen
 <details>
+* https://www.youtube.com/watch?v=KIQShH4b_oQ
+<br>
+
+<img width="1607" alt="Scherm­afbeelding 2025-04-21 om 16 16 17" src="https://github.com/user-attachments/assets/f3fb3a85-71f5-4038-a189-240e58b5f3f0" />
+
 </details>
