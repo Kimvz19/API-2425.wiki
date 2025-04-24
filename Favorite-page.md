@@ -8,9 +8,10 @@
 
 <img width="400" alt="Scherm­afbeelding 2025-04-14 om 11 37 11" src="https://github.com/user-attachments/assets/8c18b8e1-59c7-4cdf-ba32-f1000167e515" />
 
+## Het proces
 
+## UX, UI Design
 <details>
-<summary>UX, UI Design</summary>
 Mijn idee voor de UX, UI was dat het makkelijk werd voor de gebruiker om te zien welke dieren ze hadden geliked. In dit geval waren het meerdere dieren, dus is het het handigst om de dieren naast elkaar weer te geven. Bij elk dier krijgt de gebruiker de 2 opties:
 <br>
 1) De detail pagina te bekijken van het dier
@@ -29,8 +30,8 @@ Bij de delete button is express een hartje neergezet omdat dit weer de gebruiker
 
 </details>
 
+## Web api & content api
 <details>
-<summary>Web api & content api</summary>
 Voor de api's heb ik voor deze pagina gebruik gemaakt van: 
 - de content api : Petfinder 
 - WebAPI : Fetchen, Node Local Storage
@@ -42,15 +43,15 @@ Voor deze pagina gebruik ik voor data:
 
 </details> 
 
+## Functionaliteiten
 <details>
-<summary>Functionaliteiten</summary>
 Main functionaliteit : Node local storage, GePoste dieren weergeven met de boolean= true voor gepost naar mapje Scratch
 - Gebruiker kan dier bekijken op detailpagina (knopje)
 - Gebruiker kan dier verwijderen uit favorieten (knopje)
 </details>
 
+## Bronnen
 <details>
-<summary>Bronnen</summary>
 <br>
 * https://www.npmjs.com/package/body-parser
 * https://www.npmjs.com/package/node-localstorage
