@@ -44,8 +44,14 @@ Voor deze pagina gebruik ik voor data:
 
 <details>
 <summary>Functionaliteiten</summary>
+Main functionaliteit : Node local storage, GePoste dieren weergeven met de boolean= true voor gepost naar mapje Scratch
+- Gebruiker kan dier bekijken op detailpagina (knopje)
+- Gebruiker kan dier verwijderen uit favorieten (knopje)
 </details>
 
 <details>
 <summary>Bronnen</summary>
+- https://www.npmjs.com/package/body-parser
+- https://www.npmjs.com/package/node-localstorage
+- https://chatgpt.com/share/e/6809ddd8-f758-8004-b239-d514f4d2be7c
 </details>
