@@ -8,6 +8,25 @@
 
 ## Het proces
 
+<img width="500" alt="Scherm­afbeelding 2025-04-22 om 21 52 17" src="https://github.com/user-attachments/assets/d61a02fc-295d-4f81-8009-02e0bc33a7cd" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-23 om 08 53 33" src="https://github.com/user-attachments/assets/bbb3ed3d-6896-4cfd-809e-a354f3552967" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-22 om 22 14 11" src="https://github.com/user-attachments/assets/3558a1a0-5ffb-4283-9c64-b12e1b07e803" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-14 om 12 34 06" src="https://github.com/user-attachments/assets/a9a9e932-043a-40d5-9418-579ee32946fa" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-14 om 12 52 57" src="https://github.com/user-attachments/assets/59aba328-a16d-4c97-a91d-bffd4b3851dc"/>
+
+<img width="500" alt="Scherm­afbeelding 2025-04-15 om 20 26 44" src="https://github.com/user-attachments/assets/8dd73994-c51d-429b-9a4b-7b88301f2bf8" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-14 om 11 37 11" src="https://github.com/user-attachments/assets/262a5de8-ef25-4259-aa18-e1407b8dd04f" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-22 om 14 00 31" src="https://github.com/user-attachments/assets/35442534-6b75-44d8-831f-e6f6dd38247e" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-22 om 20 33 57" src="https://github.com/user-attachments/assets/e79a3367-fe98-43aa-96a5-3a2681556b80" />
+
+<img width="500" alt="Scherm­afbeelding 2025-04-22 om 18 57 25" src="https://github.com/user-attachments/assets/44736344-e518-4ae1-bcd3-a0172fbad987" />
 
 
 ### UX, UI Design
