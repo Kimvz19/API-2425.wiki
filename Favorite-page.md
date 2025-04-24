@@ -31,7 +31,10 @@ Bij de delete button is express een hartje neergezet omdat dit weer de gebruiker
 
 <details>
 <summary>Web api & content api</summary>
-</details>
+Voor de api's heb ik voor deze pagina gebruik gemaakt van: 
+- de content api : Petfinder 
+- WebAPI : Fetchen, Node Local Storage
+</details> 
 
 <details>
 <summary>Functionaliteiten</summary>
