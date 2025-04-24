@@ -5,6 +5,8 @@
 5. https://www.npmjs.com/package/body-parser
 6. https://www.petfinder.com/developers/
 7. https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
-8. 
-9.
-10. 
+8. https://vercel.com/docs/errors/DEPLOYMENT_NOT_FOUND
+9. https://vercel.com/kims-projects-e5bc19eb/api-2425
+10. https://vercel.com/docs/errors/DEPLOYMENT_NOT_FOUND
+11. https://developer.chrome.com/docs/lighthouse/best-practices/doctype?utm_source=devtools&hl=nl
+12. https://chatgpt.com/share/e/6809ddd8-f758-8004-b239-d514f4d2be7c
