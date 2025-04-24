@@ -43,8 +43,8 @@ Op deze pagina is het mogelijk om meer over het diertje te leren. Ze hebben alle
 ## Bronnen
 <details>
 * https://www.youtube.com/watch?v=KIQShH4b_oQ
+* https://rapidapi.com/wirefreethought/api/geodb-cities/playground/apiendpoint_f4626780-d13b-443e-8a21-0169642b7d5a
 <br>
+</details>
 
 <img width="1607" alt="Scherm­afbeelding 2025-04-21 om 16 16 17" src="https://github.com/user-attachments/assets/f3fb3a85-71f5-4038-a189-240e58b5f3f0" />
-
-</details>
