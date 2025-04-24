@@ -12,4 +12,5 @@ In week 3 heb ik ook nog een workshop gevolgd van Declyn over het toevoegen van 
 ## Week 4
 In week 4 heb ik vooral mijn styling gefinalized en alles werkende gemaakt. 
 
+<img width="878" alt="Scherm­afbeelding 2025-04-24 om 12 37 13" src="https://github.com/user-attachments/assets/15610a86-153f-4e93-a730-7fc25c57e73d" />
 
