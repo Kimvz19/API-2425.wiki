@@ -14,7 +14,6 @@ De Fetch API wordt gebruikt om asynchroon data op te halen van externe bronnen, 
 #### Node Local Storage API
 Deze API wordt gebruikt om gegevens lokaal op te slaan binnen de Node.js-omgeving. In dit project wordt de Node Local Storage ingezet om gebruikersvoorkeuren en zoekgeschiedenis te bewaren, zodat gebruikers hun eerdere zoekopdrachten eenvoudig kunnen terugvinden. Dit verhoogt het gebruiksgemak en zorgt ervoor dat de gebruiker niet telkens dezelfde informatie hoeft in te voeren.
 
-<br>
 #### View Transitions API
 De View Transitions API maakt het mogelijk om vloeiende overgangen te creëren tussen verschillende weergaven of pagina's op de site. Hiermee wordt het wisselen van schermen minder abrupt en visueel aantrekkelijker. Dit draagt bij aan een naadloze navigatie-ervaring, vooral bij interacties zoals het bekijken van dierprofielen of het wisselen tussen lijsten en detailpagina’s.
 
