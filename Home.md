@@ -5,9 +5,7 @@ Voor mijn project heb ik in 4 weken gewerkt aan een website, die gebruik maakt v
 <br>
 
 <img width="1377" alt="Scherm­afbeelding 2025-04-24 om 09 07 45" src="https://github.com/user-attachments/assets/2095eda9-0577-4cdc-a33e-5da70120c7d4" />
-<br>
-<br>
-<br>
+
 ## Content API
 #### Petfinder API
 Deze API wordt gebruikt om informatie op te halen over dieren die beschikbaar zijn voor adoptie. De Petfinder API levert gegevens zoals naam, ras, leeftijd, geslacht, locatie en afbeeldingen van de dieren. Hierdoor kunnen gebruikers eenvoudig geschikte huisdieren vinden op basis van hun voorkeuren en woonplaats. De API biedt uitgebreide zoekmogelijkheden en ondersteunt filtering op diverse criteria, wat zorgt voor een persoonlijke gebruikerservaring.
