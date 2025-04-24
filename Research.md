@@ -27,10 +27,6 @@ Als eerst heb ik geoefend met het ophalen van data met de api van Pokemon. Dit w
 </details>
 
 <details>
-<summary>TinyHTTP & Liquid</summary>
-</details>
-
-<details>
 <summary>Web- & content api's</summary>
 <br>
 - de content api : Petfinder & GeoAPI
