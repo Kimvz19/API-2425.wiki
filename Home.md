@@ -10,7 +10,6 @@ Deze API wordt gebruikt om informatie op te halen over dieren die beschikbaar zi
 ## Web API
 #### Fetch API
 De Fetch API wordt gebruikt om asynchroon data op te halen van externe bronnen, zoals de Petfinder API. Hiermee kun je eenvoudig GET- en POST-verzoeken sturen zonder dat de pagina opnieuw hoeft te laden. Dit zorgt voor een vlotte en moderne gebruikerservaring, waarbij nieuwe informatie dynamisch wordt toegevoegd aan de website.
-
 <br>
 #### Node Local Storage API
 Deze API wordt gebruikt om gegevens lokaal op te slaan binnen de Node.js-omgeving. In dit project wordt de Node Local Storage ingezet om gebruikersvoorkeuren en zoekgeschiedenis te bewaren, zodat gebruikers hun eerdere zoekopdrachten eenvoudig kunnen terugvinden. Dit verhoogt het gebruiksgemak en zorgt ervoor dat de gebruiker niet telkens dezelfde informatie hoeft in te voeren.
