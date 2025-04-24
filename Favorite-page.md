@@ -34,6 +34,12 @@ Bij de delete button is express een hartje neergezet omdat dit weer de gebruiker
 Voor de api's heb ik voor deze pagina gebruik gemaakt van: 
 - de content api : Petfinder 
 - WebAPI : Fetchen, Node Local Storage
+
+Voor deze pagina gebruik ik voor data: 
+- De dieren die zijn gePOST met hun id als favoriet, deze worden in de map /scratch opgeslagen. Deze is niet te zien voor de client want het wordt op ServerSide opgeslagen. 
+
+<img width="500" alt="Scherm­afbeelding 2025-04-24 om 08 39 36" src="https://github.com/user-attachments/assets/0b29bdbd-4a9d-4e31-a217-3a2c63c02e36" />
+
 </details> 
 
 <details>
